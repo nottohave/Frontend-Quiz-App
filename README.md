@@ -119,7 +119,8 @@ Describe how you used AI tools (if any) during this project. This helps demonstr
 - How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
 - What worked well? What didn't?
 
-I did not use AI to check my work. I used google search AI for samples.
+I did not use AI to check my work. I used google search AI for samples. 
+And Copilot to update a small change test on fetch html request data.
 
 
 ## Author
