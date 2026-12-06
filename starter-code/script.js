@@ -26,34 +26,34 @@ const quiz_completed = document.querySelector(".quiz-completed")
 // Color theme light and dark mode
 theme_btn.addEventListener("change", (e) => {
  if (e.target.checked) {
-  body.style.background = "url('/starter-code/assets/images/pattern-background-mobile-dark.svg') no-repeat";
+  body.style.background = "url('./starter-code/assets/images/pattern-background-mobile-dark.svg') no-repeat";
   body.style.backgroundColor = "var(--blue-900)";
-  body.style.color = "unset"
-  img_sun_light.src = "/starter-code/assets/images/icon-sun-light.svg";
-  img_moon_light.src = "/starter-code/assets/images/icon-moon-light.svg";
+  body.style.color = "unset";
+  img_sun_light.src = "./starter-code/assets/images/icon-sun-light.svg";
+  img_moon_light.src = "./starter-code/assets/images/icon-moon-light.svg";
   intro_title.style.color = "var(--white)";
   paragraph_1.style.color = "var(--blue-300)";
   question_number.style.color = "var(--blue-300)";
-  question_content.style.color = "var(--white)"
+  question_content.style.color = "var(--white)";
   title.style.color = "var(--white)";
-  score_board_tablet_mobile.style.backgroundColor = "var(--blue-850)"
+  score_board_tablet_mobile.style.backgroundColor = "var(--blue-850)";
   quiz_type.style.color = "var(--white)";
   score_number.style.color = "var(--white)";
   the_score.style.color = "var(--blue-300)";
  } else {
-  body.style.backgroundImage = "url('/starter-code/assets/images/pattern-background-mobile-light.svg')";
+  body.style.backgroundImage = "url('./starter-code/assets/images/pattern-background-mobile-light.svg')";
   body.style.backgroundColor = "var(--grey-50)";
-  img_sun_light.src = "/starter-code/assets/images/icon-sun-dark.svg";
-  img_moon_light.src = "/starter-code/assets/images/icon-moon-dark.svg";
+  img_sun_light.src = "./starter-code/assets/images/icon-sun-dark.svg";
+  img_moon_light.src = "./starter-code/assets/images/icon-moon-dark.svg";
   intro_title.style.color = "var(--blue-900)";
   paragraph_1.style.color = "var(--gray-500)";
   question_number.style.color = "var(--gray-500)";
   question_content.style.color = "var(--blue-900)";
-  title.style.color = "var(--blue-900)"
-  score_board_tablet_mobile.style.backgroundColor = "var(--white)"
-  quiz_type.style.color = "var(--blue-900)"
-  score_number.style.color = "var(--blue-900)"
-  the_score.style.color = "var(--grey-500)"
+  title.style.color = "var(--blue-900)";
+  score_board_tablet_mobile.style.backgroundColor = "var(--white)";
+  quiz_type.style.color = "var(--blue-900)";
+  score_number.style.color = "var(--blue-900)";
+  the_score.style.color = "var(--grey-500)";
 
  }
 })
@@ -93,7 +93,7 @@ function startQuiz() {
 
 
 function htmlQuiz() {
-     fetch('/starter-code/data.json').then((response) => {
+     fetch('./starter-code/data.json').then((response) => {
     if(!response.ok) return console.log('Opps! Something went wrong.')
 
     return response.json();
@@ -315,7 +315,7 @@ function cssQuiz() {
 
 
 function javascriptQuiz() {
-     fetch('/starter-code/data.json').then((response) => {
+     fetch('./starter-code/data.json').then((response) => {
     if(!response.ok) return console.log('Opps! Something went wrong.')
 
     return response.json();
